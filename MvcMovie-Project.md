@@ -12,7 +12,7 @@
 <h1>Classroom Questions</h1>
 
 What method in what class gets called when you run your application and it displays its first page?
-   **Startup Class**
+   **Startup Class**  Correct answer:  Set a Breakpoint,  Right click the method and "Go to View", change some data. 
 
 What port is your application running on?
 ** http://localhost:59639/**
