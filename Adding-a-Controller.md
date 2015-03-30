@@ -17,7 +17,7 @@ I then added "Welcome" to the url and the message received was "This is the Welc
 
 2.  What are the default Controller and Action?  **Home and Index**
 
-3.  What are two different ways to reach action methods with two or more parameters?  Describe how you would use each.  **You can reach action methods with two or more parameters by changing the method to include two parameters or by route data/mapping.**  
+3.  What are two different ways to reach action methods with two or more parameters?  Describe how you would use each.  **You can reach action methods with two or more parameters by changing the method to include two parameters in a query string or by route data/mapping.**  
  
 
 
