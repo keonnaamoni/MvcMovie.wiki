@@ -13,6 +13,7 @@ Adding the MovieDBContext class will handle fetching, storing and updating in th
 
 <h1>Classroom Assignment</h1>
 
-**What is a DBContext<Movie>? ** (use the C# names "generics" and "collection")
+****What is a DBContext<Movie>? ** (use the C# names "generics" and "collection")**
+Constructs a new context instance using conventions to create the name of the database to which a connection will be made. By convention the name is the full name (namespace + class name) of the derived context class. For more information on how this is used to create a connection, see the remarks section for DbContext.
 
 **What is the {get; set;) syntax, and what does it do.**  Get and set are accessors.  Get returns a value of the property type.  It must return information requested.  Set returns the value name.  It prints out the actual answer of the property 
