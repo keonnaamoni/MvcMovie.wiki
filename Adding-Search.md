@@ -17,4 +17,5 @@ By creating a variable query list and by another filtering component such as gen
 
 
 **3.  How does the controller know if the user just pressed search (or looking at all the movies)?**
+The controller is prompted by the user input.  So if the filter is set to all, it will show all movies in the database.  If there is data entered into the search field and the browser returns the criteria per the search then the controller is prompted to honor the search.
 
